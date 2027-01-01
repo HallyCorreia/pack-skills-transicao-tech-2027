@@ -2,11 +2,11 @@
 
 Por Hallysson Correia (@h_bcorreia), desenvolvedor focado em IA.
 
-Você quer entrar na área de tecnologia em 2027 e não sabe por onde começar? Este pack traz 7 skills de IA que funcionam como um mentor de transição: elas te ajudam a escolher a trilha, montar o plano, construir projetos, destravar nos erros, arrumar o currículo, treinar para entrevista e aprender o inglês da área.
+Você quer entrar na área de tecnologia em 2027 e não sabe por onde começar? Este pack traz 8 skills de IA que funcionam como um mentor de transição: elas te ajudam a escolher a trilha, montar o plano, construir projetos, destravar nos erros, arrumar o currículo, treinar para entrevista, aprender o inglês da área e testar suas ideias sem bajulação.
 
 Sem promessa milagrosa: skill nenhuma estuda por você. O que elas fazem é encurtar o caminho de quem estuda de verdade.
 
-## As 7 skills
+## As 8 skills
 
 | Skill | Para que serve | Comece pedindo |
 |---|---|---|
@@ -17,6 +17,7 @@ Sem promessa milagrosa: skill nenhuma estuda por você. O que elas fazem é encu
 | `curriculo-e-linkedin` | Currículo e perfil a partir da sua experiência real | "Reescreve meu resumo para vaga júnior." |
 | `simulador-de-entrevista` | Treino de entrevista com feedback | "Simula uma entrevista de suporte júnior comigo?" |
 | `ingles-para-tech` | Rotina gratuita de inglês para a área | "Meu inglês é zero. Monta minha rotina?" |
+| `socio-cetico` | Testar ideia de freela, produto ou preço sem bajulação | "Quero vender site pra comércio local. Seja meu sócio cético." |
 
 ## Como instalar
 
